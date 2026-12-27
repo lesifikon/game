@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://cvwrfokt5v8ue"]
 
 [node name="Node2D" type="Node2D" unique_id=180397847]
+
+[node name="Button" type="Button" parent="." unique_id=525488544]
+offset_right = 8.0
+offset_bottom = 8.0
